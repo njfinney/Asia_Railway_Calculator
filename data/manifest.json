@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T21:53:00.932Z",
+  "generated": "2027-01-01T12:10:00.287Z",
   "countries": {
     "turkey": {
       "name": "Turkey",
@@ -12,10 +12,10 @@
       ],
       "stations": 0,
       "stationFileKB": 0,
-      "stationsExtracted": "2026-12-01T20:28:21.701Z",
+      "stationsExtracted": "2027-01-01T10:41:25.719Z",
       "railwaySegments": 0,
       "railwayFileKB": 0,
-      "railwaysExtracted": "2026-12-01T20:52:41.706Z"
+      "railwaysExtracted": "2027-01-01T11:01:44.260Z"
     },
     "romania": {
       "name": "Romania",
@@ -28,10 +28,10 @@
       ],
       "stations": 0,
       "stationFileKB": 0,
-      "stationsExtracted": "2026-12-01T20:24:31.475Z",
-      "railwaySegments": 0,
-      "railwayFileKB": 0,
-      "railwaysExtracted": "2026-12-01T20:32:57.723Z"
+      "stationsExtracted": "2027-01-01T10:40:10.963Z",
+      "railwaySegments": 4562,
+      "railwayFileKB": 1752,
+      "railwaysExtracted": "2027-01-01T10:47:26.998Z"
     },
     "ukraine": {
       "name": "Ukraine",
@@ -128,10 +128,10 @@
       ],
       "stations": 0,
       "stationFileKB": 0,
-      "stationsExtracted": "2026-12-01T20:26:26.558Z",
-      "railwaySegments": 0,
-      "railwayFileKB": 0,
-      "railwaysExtracted": "2026-12-01T20:47:10.313Z"
+      "stationsExtracted": "2027-01-01T10:40:50.572Z",
+      "railwaySegments": 15488,
+      "railwayFileKB": 3396,
+      "railwaysExtracted": "2027-01-01T10:57:28.259Z"
     },
     "turkmenistan": {
       "name": "Turkmenistan",
